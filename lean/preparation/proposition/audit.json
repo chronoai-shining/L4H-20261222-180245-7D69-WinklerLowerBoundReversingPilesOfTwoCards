@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The two-pile endpoint gives two moves. The target’s integer bound uses addition of two before division, which is the ceiling for nonnegative integers.",
+      "clause": "source-claim",
+      "conclusion": "Theorem 3 states the rounded-up third of the total number of unordered card pairs for every number of piles at least two. The potential function starts at twice the number of pairs of piles, ends at its negative, and the opening and closing defect forces the stated numerator.",
+      "definitions": "Theorem 3 states the rounded-up third of the total number of unordered card pairs for every number of piles at least two. The potential function starts at twice the number of pairs of piles, ends at its negative, and the opening and closing defect forces the stated numerator.",
+      "dependencies": "The frozen target elaborated independently with the pinned Lean environment and no task-specific axioms.",
+      "hypotheses": "Theorem 3 states the rounded-up third of the total number of unordered card pairs for every number of piles at least two. The potential function starts at twice the number of pairs of piles, ends at its negative, and the opening and closing defect forces the stated numerator.",
+      "nonvacuity": "The two-pile endpoint gives two moves. The target’s integer bound uses addition of two before division, which is the ceiling for nonnegative integers.",
+      "quantifiers": "Theorem 3 states the rounded-up third of the total number of unordered card pairs for every number of piles at least two. The potential function starts at twice the number of pairs of piles, ends at its negative, and the opening and closing defect forces the stated numerator.",
+      "scope_and_credit": "Strehler pages 2 to 3, Theorem 3 and its proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4d293beaa9573e363303d6eac2aa10cd09607974edcabe6f65ca8c7ffe3035ca",
+  "repository": "lean4human/L4H-20261222-180245-7D69-WinklerLowerBoundReversingPilesOfTwoCards",
+  "reviewer_operation": "site-review-9CB5spsGRlm6DoDfPyMJdYNwMVbwNDWig1UrR9YBC1I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Theorem 3 states the rounded-up third of the total number of unordered card pairs for every number of piles at least two. The potential function starts at twice the number of pairs of piles, ends at its negative, and the opening and closing defect forces the stated numerator. The two-pile endpoint gives two moves. The target’s integer bound uses addition of two before division, which is the ceiling for nonnegative integers.",
+  "source_digest": "a836b893902bff133783b1f57b3157b2f97c56baa5a6d244f093a54a2ad98e65",
+  "target_id": "proposition"
+}
