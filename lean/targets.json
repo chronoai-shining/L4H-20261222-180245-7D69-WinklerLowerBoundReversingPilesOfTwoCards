@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-180245-7D69-WinklerLowerBoundReversingPilesOfTwoCards",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "419019fe77eaef28e852f9a3edb310ff021a819f2bf202d674af126bb49c1b36",
+      "source": {
+        "revision": "e77336ee98c9a4a1a5cfe88a2ecf36d621d11c13",
+        "path": "README.md",
+        "sha256": "a836b893902bff133783b1f57b3157b2f97c56baa5a6d244f093a54a2ad98e65",
+        "authors": [
+          "Peter Winkler"
+        ],
+        "locator": "Page 1, Section 1, third paragraph, Winkler's lower bound",
+        "prior_credit": "Peter Winkler gave this bound for his puzzle Sorting pairs in bins in Mathematical Puzzles: A Connoisseur's Collection (2004). Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012) also credit it to Winkler. The selected edition gives a short self-contained proof by a potential function in Theorem 3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n\\ge2$, every sequence of moves that reverses the order of the $n$ piles $\\{1,1\\},\\dots,\\{n,n\\}$ has at least $\\lceil n(2n-1)/3\\rceil$ moves; that is, $a(n)\\ge\\lceil n(2n-1)/3\\rceil$.",
+          "title": "Winkler's lower bound for reversing piles of two cards",
+          "value": "The bound is the benchmark for every known value of the sequence, and every claim that a solution is optimal rests on it."
+        },
+        "zh": {
+          "statement": "对每个 $n\\ge2$，任何使 $n$ 堆 $\\{1,1\\},\\dots,\\{n,n\\}$ 顺序反转的操作序列至少有 $\\lceil n(2n-1)/3\\rceil$ 步，即 $a(n)\\ge\\lceil n(2n-1)/3\\rceil$。",
+          "title": "反转每堆两张牌的牌堆所需步数的 Winkler 下界",
+          "value": "该下界是此数列每个已知值的比较基准，关于解为最优的每个论断都依赖于它。"
+        }
+      }
+    }
+  }
 }
