@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "419019fe77eaef28e852f9a3edb310ff021a819f2bf202d674af126bb49c1b36",
-      "source": {
-        "revision": "e77336ee98c9a4a1a5cfe88a2ecf36d621d11c13",
-        "path": "README.md",
-        "sha256": "a836b893902bff133783b1f57b3157b2f97c56baa5a6d244f093a54a2ad98e65",
-        "authors": [
-          "Peter Winkler"
-        ],
-        "locator": "Page 1, Section 1, third paragraph, Winkler's lower bound",
-        "prior_credit": "Peter Winkler gave this bound for his puzzle Sorting pairs in bins in Mathematical Puzzles: A Connoisseur's Collection (2004). Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012) also credit it to Winkler. The selected edition gives a short self-contained proof by a potential function in Theorem 3."
-      },
       "reading": {
         "en": {
           "statement": "For every $n\\ge2$, every sequence of moves that reverses the order of the $n$ piles $\\{1,1\\},\\dots,\\{n,n\\}$ has at least $\\lceil n(2n-1)/3\\rceil$ moves; that is, $a(n)\\ge\\lceil n(2n-1)/3\\rceil$.",
@@ -35,7 +23,43 @@
           "title": "反转每堆两张牌的牌堆所需步数的 Winkler 下界",
           "value": "该下界是此数列每个已知值的比较基准，关于解为最优的每个论断都依赖于它。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One pile is excluded: it is already reversed with no move while the bound gives one, so Theorem 3 assumes at least two piles. Runs of every length are covered, including runs that are not optimal and runs that revisit positions.",
+        "correspondence": {
+          "conclusion": "k is at least winklerBound n, the ceiling of one third of n times one less than twice n.",
+          "correspondence": "For a natural number m the ceiling of m divided by three equals the floor of m plus two divided by three, so winklerBound n is the ceiling in the bound. Cards are named by their starting pile as in the first paragraph of Section 1, rather than by their destination as in Section 2; this renames the cards and changes no number of moves. Excluding exchanges of two equal cards removes only moves that leave the position unchanged, matching the move of Section 2.",
+          "definitions": "pileStart n puts two copies of card i on pile i, and pileGoal n puts two copies of the mirror card Fin.rev i on pile i. pileMove n p q holds when q arises from p by exchanging a card x of pile i with a different card y of pile i plus one. pileRun n k p says that p starts at pileStart n, equals pileGoal n at step k and makes one move at each step before k. pileSolvable n k says that such a run exists. winklerBound n is the natural number quotient of n times one less than twice n, plus two, by three.",
+          "hypotheses": "n is at least two, and some run of exactly k moves leads from the starting position of the n piles to the reversed position.",
+          "reviewer": "site-review-9CB5spsGRlm6DoDfPyMJdYNwMVbwNDWig1UrR9YBC1I",
+          "scope": "Every number of piles from two on and every run of any length.",
+          "source_statement": "Page 1, Section 1, third paragraph, Winkler's lower bound: Winkler [7] gave the lower bound ⌈n(2n − 1)/3⌉."
+        },
+        "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+        "domains": "Numbers of piles and of moves are natural numbers. A position maps the piles, indexed by Fin n, to multisets of cards in Fin n.",
+        "evidence": {
+          "audit_sha256": "e2932bb9a28b05d70965093078348146d0e69f0e54ec1981138587e38ff92f96",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4d293beaa9573e363303d6eac2aa10cd09607974edcabe6f65ca8c7ffe3035ca"
+        },
+        "nonvacuity": "For two piles the run of two moves through the position with one card of each kind in both piles satisfies the hypothesis; this was checked in Lean outside the target.",
+        "preparer": "site-publication-e77336ee98c9a4a1a5cfe88a2ecf36d621d11c13",
+        "reviewer": "site-review-9CB5spsGRlm6DoDfPyMJdYNwMVbwNDWig1UrR9YBC1I",
+        "source_sha256": "a836b893902bff133783b1f57b3157b2f97c56baa5a6d244f093a54a2ad98e65",
+        "target_digest": "419019fe77eaef28e852f9a3edb310ff021a819f2bf202d674af126bb49c1b36"
+      },
+      "source": {
+        "authors": [
+          "Peter Winkler"
+        ],
+        "locator": "Page 1, Section 1, third paragraph, Winkler's lower bound",
+        "path": "README.md",
+        "prior_credit": "Peter Winkler gave this bound for his puzzle Sorting pairs in bins in Mathematical Puzzles: A Connoisseur's Collection (2004). Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012) also credit it to Winkler. The selected edition gives a short self-contained proof by a potential function in Theorem 3.",
+        "revision": "e77336ee98c9a4a1a5cfe88a2ecf36d621d11c13",
+        "sha256": "a836b893902bff133783b1f57b3157b2f97c56baa5a6d244f093a54a2ad98e65"
+      },
+      "state": "ready",
+      "target_digest": "419019fe77eaef28e852f9a3edb310ff021a819f2bf202d674af126bb49c1b36"
     }
   }
 }
